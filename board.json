@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T03:33:13.287Z",
+  "updatedAt": "2026-12-01T03:13:32.093Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -47,7 +47,10 @@
       "date": "Nov 06",
       "src": "BLS",
       "period": "2026-10-01",
-      "pending": null
+      "pending": {
+        "forecast": 94,
+        "eventDate": "2026-12-04T08:30:00-05:00"
+      }
     },
     "unemp": {
       "actual": 4.1,
@@ -55,7 +58,10 @@
       "date": "Nov 06",
       "src": "BLS",
       "period": "2026-10-01",
-      "pending": null
+      "pending": {
+        "forecast": 4.1,
+        "eventDate": "2026-12-04T08:30:00-05:00"
+      }
     },
     "claims": {
       "actual": 189,
@@ -63,7 +69,10 @@
       "date": "Nov 25",
       "src": "Dept. of Labor",
       "period": "2026-11-21",
-      "pending": null
+      "pending": {
+        "forecast": 190,
+        "eventDate": "2026-12-03T08:30:00-05:00"
+      }
     },
     "adp": {
       "actual": 86,
@@ -71,7 +80,10 @@
       "date": "Nov 04",
       "src": "ADP",
       "period": "2026-10-01",
-      "pending": null
+      "pending": {
+        "forecast": 80,
+        "eventDate": "2026-12-02T08:15:00-05:00"
+      }
     },
     "jolts": {
       "actual": 7.523,
@@ -79,21 +91,30 @@
       "date": "Nov 03",
       "src": "BLS",
       "period": "2026-09-01",
-      "pending": null
+      "pending": {
+        "forecast": 7.44,
+        "eventDate": "2026-12-01T10:00:00-05:00"
+      }
     },
     "mpmi": {
       "actual": 54.5,
       "forecast": 54.5,
       "date": "Oct 01",
       "src": "ISM",
-      "pending": null
+      "pending": {
+        "forecast": 55,
+        "eventDate": "2026-12-01T10:00:00-05:00"
+      }
     },
     "spmi": {
       "actual": 55.4,
       "forecast": 54.8,
       "date": "Sep 03",
       "src": "ISM",
-      "pending": null
+      "pending": {
+        "forecast": 54.6,
+        "eventDate": "2026-12-03T10:00:00-05:00"
+      }
     },
     "conf": {
       "actual": 81.9,
@@ -103,69 +124,109 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.61,
+      "actual": 4.69,
       "forecast": 4.67,
-      "date": "Nov 25",
+      "date": "Nov 27",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
     {
-      "date": "Nov 25",
+      "date": "Dec 01",
+      "time": "10:00",
+      "name": "ISM Manufacturing PMI",
+      "section": "Growth",
+      "forecast": "55.0",
+      "previous": "55.5"
+    },
+    {
+      "date": "Dec 01",
+      "time": "10:00",
+      "name": "JOLTS Job Openings",
+      "section": "Jobs",
+      "forecast": "7.44M",
+      "previous": "7.52M"
+    },
+    {
+      "date": "Dec 03",
+      "time": "10:00",
+      "name": "ISM Services PMI",
+      "section": "Growth",
+      "forecast": "54.6",
+      "previous": "54.5"
+    },
+    {
+      "date": "Dec 04",
       "time": "08:30",
-      "name": "Core PCE Price Index m/m",
-      "section": "Inflation",
+      "name": "Average Hourly Earnings m/m",
+      "section": "Jobs",
       "forecast": "0.3%",
-      "previous": "0.3%"
+      "previous": "0.4%"
     },
     {
-      "date": "Nov 25",
+      "date": "Dec 04",
       "time": "08:30",
-      "name": "Prelim GDP q/q",
-      "section": "Growth",
-      "forecast": "3.5%",
-      "previous": "3.4%"
+      "name": "Non-Farm Employment Change",
+      "section": "Jobs",
+      "forecast": "94K",
+      "previous": "165K"
     },
     {
-      "date": "Nov 25",
+      "date": "Dec 04",
       "time": "08:30",
-      "name": "Prelim GDP Price Index q/q",
+      "name": "Unemployment Rate",
+      "section": "Jobs",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "Dec 04",
+      "time": "10:00",
+      "name": "Prelim UoM Consumer Sentiment",
       "section": "Growth",
-      "forecast": "2.3%",
-      "previous": "2.3%"
+      "forecast": "53.4",
+      "previous": "51.0"
+    },
+    {
+      "date": "Dec 04",
+      "time": "10:00",
+      "name": "Prelim UoM Inflation Expectations",
+      "section": "Inflation",
+      "forecast": "—",
+      "previous": "4.3%"
     }
   ],
   "risk": {
     "fast": {
-      "score": 0.11,
-      "label": "Mixed"
+      "score": 0.33,
+      "label": "Risk-on"
     },
     "slow": {
-      "score": -1,
+      "score": -0.78,
       "label": "Risk-off"
     },
-    "score": -1,
+    "score": -0.78,
     "label": "Risk-off",
-    "asOf": "Nov 26",
+    "asOf": "Nov 27",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "26.8",
-        "ref5": "28.8",
-        "ref20": "23.6",
-        "signalFast": -1,
-        "signalSlow": -1,
+        "value": "23.8",
+        "ref5": "26.4",
+        "ref20": "23.8",
+        "signalFast": 1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.77%",
-        "ref5": "3.73%",
-        "ref20": "3.46%",
+        "value": "3.68%",
+        "ref5": "3.71%",
+        "ref20": "3.48%",
         "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
@@ -174,9 +235,9 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,183",
-        "ref5": "7,141",
-        "ref20": "7,423",
+        "value": "7,345",
+        "ref5": "7,253",
+        "ref20": "7,390",
         "signalFast": 1,
         "signalSlow": -1,
         "weight": 1
@@ -185,10 +246,10 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "106.39",
-        "ref5": "105.53",
-        "ref20": "108.00",
-        "signalFast": 1,
+        "value": "105.53",
+        "ref5": "105.58",
+        "ref20": "107.74",
+        "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
       },
@@ -196,9 +257,9 @@
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.25%",
-        "ref5": "0.28%",
-        "ref20": "0.38%",
+        "value": "0.19%",
+        "ref5": "0.29%",
+        "ref20": "0.37%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 0.5
@@ -206,67 +267,67 @@
     ]
   },
   "cot": {
-    "asOf": "Nov 17",
+    "asOf": "Nov 24",
     "ccys": [
       {
         "ccy": "NZD",
-        "net": -63245,
-        "chg": -7879,
-        "pct": 2
+        "net": -63214,
+        "chg": 31,
+        "pct": 3
       },
       {
         "ccy": "AUD",
-        "net": -182060,
-        "chg": -30307,
+        "net": -184828,
+        "chg": -2768,
         "pct": 1
       },
       {
         "ccy": "EUR",
-        "net": -142710,
-        "chg": -6314,
-        "pct": 2
+        "net": -122904,
+        "chg": 19806,
+        "pct": 4
       },
       {
         "ccy": "GBP",
-        "net": -32304,
-        "chg": 10912,
-        "pct": 34
+        "net": -36613,
+        "chg": -4309,
+        "pct": 31
       },
       {
         "ccy": "JPY",
-        "net": 116317,
-        "chg": -6796,
-        "pct": 87
-      },
-      {
-        "ccy": "CHF",
-        "net": -8281,
-        "chg": 872,
+        "net": 139718,
+        "chg": 23401,
         "pct": 94
       },
       {
+        "ccy": "CHF",
+        "net": -4035,
+        "chg": 4246,
+        "pct": 98
+      },
+      {
         "ccy": "CAD",
-        "net": -45048,
-        "chg": -12456,
-        "pct": 78
+        "net": -34971,
+        "chg": 10077,
+        "pct": 83
       },
       {
         "ccy": "USD",
-        "net": 13345,
-        "chg": -468,
-        "pct": 77
+        "net": 13151,
+        "chg": -194,
+        "pct": 75
       }
     ]
   },
   "dxy": {
-    "value": 103.871,
-    "ema": 103.182,
-    "emaPrev": 102.708,
+    "value": 104.372,
+    "ema": 103.295,
+    "emaPrev": 102.839,
     "trend": 1,
-    "asOf": "Nov 27"
+    "asOf": "Nov 30"
   },
   "unmatched": [
-    "Core PCE Price Index m/m"
+    "Average Hourly Earnings m/m"
   ],
   "missingForecast": []
 }
