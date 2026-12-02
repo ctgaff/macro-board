@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:13:32.093Z",
+  "updatedAt": "2026-12-02T11:20:33.490Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -48,7 +48,7 @@
       "src": "BLS",
       "period": "2026-10-01",
       "pending": {
-        "forecast": 94,
+        "forecast": 92,
         "eventDate": "2026-12-04T08:30:00-05:00"
       }
     },
@@ -70,7 +70,7 @@
       "src": "Dept. of Labor",
       "period": "2026-11-21",
       "pending": {
-        "forecast": 190,
+        "forecast": 192,
         "eventDate": "2026-12-03T08:30:00-05:00"
       }
     },
@@ -86,25 +86,19 @@
       }
     },
     "jolts": {
-      "actual": 7.523,
-      "forecast": 7.15,
-      "date": "Nov 03",
+      "actual": 7.739,
+      "forecast": 7.44,
+      "date": "Dec 01",
       "src": "BLS",
-      "period": "2026-09-01",
-      "pending": {
-        "forecast": 7.44,
-        "eventDate": "2026-12-01T10:00:00-05:00"
-      }
+      "period": "2026-10-01",
+      "pending": null
     },
     "mpmi": {
       "actual": 54.5,
-      "forecast": 54.5,
+      "forecast": 55,
       "date": "Oct 01",
       "src": "ISM",
-      "pending": {
-        "forecast": 55,
-        "eventDate": "2026-12-01T10:00:00-05:00"
-      }
+      "pending": null
     },
     "spmi": {
       "actual": 55.4,
@@ -124,29 +118,13 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.69,
+      "actual": 4.74,
       "forecast": 4.67,
-      "date": "Nov 27",
+      "date": "Nov 30",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
-    {
-      "date": "Dec 01",
-      "time": "10:00",
-      "name": "ISM Manufacturing PMI",
-      "section": "Growth",
-      "forecast": "55.0",
-      "previous": "55.5"
-    },
-    {
-      "date": "Dec 01",
-      "time": "10:00",
-      "name": "JOLTS Job Openings",
-      "section": "Jobs",
-      "forecast": "7.44M",
-      "previous": "7.52M"
-    },
     {
       "date": "Dec 03",
       "time": "10:00",
@@ -168,7 +146,7 @@
       "time": "08:30",
       "name": "Non-Farm Employment Change",
       "section": "Jobs",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K"
     },
     {
@@ -198,36 +176,36 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.33,
+      "score": 0.78,
       "label": "Risk-on"
     },
     "slow": {
-      "score": -0.78,
+      "score": -0.56,
       "label": "Risk-off"
     },
-    "score": -0.78,
+    "score": -0.56,
     "label": "Risk-off",
-    "asOf": "Nov 27",
+    "asOf": "Nov 30",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "23.8",
-        "ref5": "26.4",
-        "ref20": "23.8",
+        "value": "22.0",
+        "ref5": "25.4",
+        "ref20": "23.9",
         "signalFast": 1,
-        "signalSlow": 0,
+        "signalSlow": 1,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.68%",
+        "value": "3.60%",
         "ref5": "3.71%",
         "ref20": "3.48%",
-        "signalFast": 0,
+        "signalFast": 1,
         "signalSlow": -1,
         "weight": 1
       },
@@ -246,10 +224,10 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.53",
-        "ref5": "105.58",
-        "ref20": "107.74",
-        "signalFast": 0,
+        "value": "106.30",
+        "ref5": "105.71",
+        "ref20": "107.53",
+        "signalFast": 1,
         "signalSlow": -1,
         "weight": 1
       },
@@ -320,11 +298,11 @@
     ]
   },
   "dxy": {
-    "value": 104.372,
-    "ema": 103.295,
-    "emaPrev": 102.839,
+    "value": 104.292,
+    "ema": 103.39,
+    "emaPrev": 102.939,
     "trend": 1,
-    "asOf": "Nov 30"
+    "asOf": "Dec 01"
   },
   "unmatched": [
     "Average Hourly Earnings m/m"
