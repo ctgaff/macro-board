@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:20:33.490Z",
+  "updatedAt": "2026-12-03T15:19:03.744Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -64,26 +64,20 @@
       }
     },
     "claims": {
-      "actual": 189,
-      "forecast": 201,
-      "date": "Nov 25",
+      "actual": 181,
+      "forecast": 192,
+      "date": "Dec 03",
       "src": "Dept. of Labor",
-      "period": "2026-11-21",
-      "pending": {
-        "forecast": 192,
-        "eventDate": "2026-12-03T08:30:00-05:00"
-      }
+      "period": "2026-11-28",
+      "pending": null
     },
     "adp": {
-      "actual": 86,
-      "forecast": 67,
-      "date": "Nov 04",
+      "actual": 76,
+      "forecast": 80,
+      "date": "Dec 02",
       "src": "ADP",
-      "period": "2026-10-01",
-      "pending": {
-        "forecast": 80,
-        "eventDate": "2026-12-02T08:15:00-05:00"
-      }
+      "period": "2026-11-01",
+      "pending": null
     },
     "jolts": {
       "actual": 7.739,
@@ -102,13 +96,10 @@
     },
     "spmi": {
       "actual": 55.4,
-      "forecast": 54.8,
+      "forecast": 54.6,
       "date": "Sep 03",
       "src": "ISM",
-      "pending": {
-        "forecast": 54.6,
-        "eventDate": "2026-12-03T10:00:00-05:00"
-      }
+      "pending": null
     },
     "conf": {
       "actual": 81.9,
@@ -118,21 +109,13 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.74,
-      "forecast": 4.67,
-      "date": "Nov 30",
+      "actual": 4.84,
+      "forecast": 4.68,
+      "date": "Dec 01",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
-    {
-      "date": "Dec 03",
-      "time": "10:00",
-      "name": "ISM Services PMI",
-      "section": "Growth",
-      "forecast": "54.6",
-      "previous": "54.5"
-    },
     {
       "date": "Dec 04",
       "time": "08:30",
@@ -176,23 +159,23 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.78,
+      "score": 0.56,
       "label": "Risk-on"
     },
     "slow": {
-      "score": -0.56,
-      "label": "Risk-off"
+      "score": -0.11,
+      "label": "Mixed"
     },
-    "score": -0.56,
-    "label": "Risk-off",
-    "asOf": "Nov 30",
+    "score": -0.11,
+    "label": "Mixed",
+    "asOf": "Dec 02",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "22.0",
-        "ref5": "25.4",
+        "value": "18.4",
+        "ref5": "22.0",
         "ref20": "23.9",
         "signalFast": 1,
         "signalSlow": 1,
@@ -202,32 +185,32 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.60%",
-        "ref5": "3.71%",
-        "ref20": "3.48%",
+        "value": "3.51%",
+        "ref5": "3.67%",
+        "ref20": "3.49%",
         "signalFast": 1,
-        "signalSlow": -1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,345",
-        "ref5": "7,253",
-        "ref20": "7,390",
+        "value": "7,401",
+        "ref5": "7,326",
+        "ref20": "7,375",
         "signalFast": 1,
-        "signalSlow": -1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "106.30",
-        "ref5": "105.71",
-        "ref20": "107.53",
-        "signalFast": 1,
+        "value": "106.10",
+        "ref5": "106.24",
+        "ref20": "107.08",
+        "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
       },
@@ -235,9 +218,9 @@
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.19%",
-        "ref5": "0.29%",
-        "ref20": "0.37%",
+        "value": "0.21%",
+        "ref5": "0.28%",
+        "ref20": "0.32%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 0.5
@@ -298,11 +281,11 @@
     ]
   },
   "dxy": {
-    "value": 104.292,
-    "ema": 103.39,
-    "emaPrev": 102.939,
+    "value": 104.918,
+    "ema": 103.657,
+    "emaPrev": 103.109,
     "trend": 1,
-    "asOf": "Dec 01"
+    "asOf": "Dec 03"
   },
   "unmatched": [
     "Average Hourly Earnings m/m"
