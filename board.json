@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:46:44.033Z",
+  "updatedAt": "2026-12-04T21:13:03.378Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -42,26 +42,20 @@
       "pending": null
     },
     "nfp": {
-      "actual": 165,
-      "forecast": 65,
-      "date": "Nov 06",
+      "actual": -6,
+      "forecast": 92,
+      "date": "Dec 04",
       "src": "BLS",
-      "period": "2026-10-01",
-      "pending": {
-        "forecast": 92,
-        "eventDate": "2026-12-04T08:30:00-05:00"
-      }
+      "period": "2026-11-01",
+      "pending": null
     },
     "unemp": {
-      "actual": 4.1,
-      "forecast": 4.2,
-      "date": "Nov 06",
+      "actual": 4,
+      "forecast": 4.1,
+      "date": "Dec 04",
       "src": "BLS",
-      "period": "2026-10-01",
-      "pending": {
-        "forecast": 4.1,
-        "eventDate": "2026-12-04T08:30:00-05:00"
-      }
+      "period": "2026-11-01",
+      "pending": null
     },
     "claims": {
       "actual": 181,
@@ -159,24 +153,24 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.67,
+      "score": 0.44,
       "label": "Risk-on"
     },
     "slow": {
-      "score": -0.11,
+      "score": 0.11,
       "label": "Mixed"
     },
-    "score": -0.11,
+    "score": 0.11,
     "label": "Mixed",
-    "asOf": "Dec 02",
+    "asOf": "Dec 03",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "18.4",
-        "ref5": "22.0",
-        "ref20": "23.9",
+        "value": "18.5",
+        "ref5": "20.4",
+        "ref20": "23.4",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -186,7 +180,7 @@
         "name": "High-yield spread",
         "note": "Credit stress",
         "value": "3.48%",
-        "ref5": "3.61%",
+        "ref5": "3.55%",
         "ref20": "3.50%",
         "signalFast": 1,
         "signalSlow": 0,
@@ -196,20 +190,20 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,401",
-        "ref5": "7,326",
-        "ref20": "7,375",
-        "signalFast": 1,
-        "signalSlow": 0,
+        "value": "7,406",
+        "ref5": "7,371",
+        "ref20": "7,361",
+        "signalFast": 0,
+        "signalSlow": 1,
         "weight": 1
       },
       {
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "106.10",
-        "ref5": "106.24",
-        "ref20": "107.08",
+        "value": "105.78",
+        "ref5": "106.12",
+        "ref20": "106.93",
         "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
@@ -228,64 +222,64 @@
     ]
   },
   "cot": {
-    "asOf": "Nov 24",
+    "asOf": "Dec 01",
     "ccys": [
       {
         "ccy": "NZD",
-        "net": -63214,
-        "chg": 31,
-        "pct": 3
-      },
-      {
-        "ccy": "AUD",
-        "net": -184828,
-        "chg": -2768,
-        "pct": 1
-      },
-      {
-        "ccy": "EUR",
-        "net": -122904,
-        "chg": 19806,
+        "net": -58758,
+        "chg": 4456,
         "pct": 4
       },
       {
+        "ccy": "AUD",
+        "net": -167381,
+        "chg": 17447,
+        "pct": 2
+      },
+      {
+        "ccy": "EUR",
+        "net": -95094,
+        "chg": 27810,
+        "pct": 6
+      },
+      {
         "ccy": "GBP",
-        "net": -36613,
-        "chg": -4309,
-        "pct": 31
+        "net": -36015,
+        "chg": 598,
+        "pct": 32
       },
       {
         "ccy": "JPY",
-        "net": 139718,
-        "chg": 23401,
-        "pct": 94
+        "net": 90615,
+        "chg": -49103,
+        "pct": 82
       },
       {
         "ccy": "CHF",
-        "net": -4035,
-        "chg": 4246,
-        "pct": 98
+        "net": -8252,
+        "chg": -4217,
+        "pct": 94
       },
       {
         "ccy": "CAD",
-        "net": -34971,
-        "chg": 10077,
-        "pct": 83
+        "net": -65095,
+        "chg": -30124,
+        "pct": 69
       },
       {
         "ccy": "USD",
-        "net": 13151,
-        "chg": -194,
-        "pct": 75
+        "net": 12502,
+        "chg": -649,
+        "pct": 72
       }
     ]
   },
   "dxy": {
-    "value": 104.918,
-    "ema": 103.657,
-    "emaPrev": 103.109,
+    "value": 105.204,
+    "ema": 103.805,
+    "emaPrev": 103.182,
     "trend": 1,
-    "asOf": "Dec 03"
+    "asOf": "Dec 04"
   },
   "unmatched": [
     "Average Hourly Earnings m/m"
