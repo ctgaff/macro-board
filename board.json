@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:13:03.378Z",
+  "updatedAt": "2026-12-05T03:07:07.987Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -104,8 +104,8 @@
     },
     "y2": {
       "actual": 4.86,
-      "forecast": 4.7,
-      "date": "Dec 02",
+      "forecast": 4.71,
+      "date": "Dec 03",
       "src": "Treasury · vs 21-day avg"
     }
   },
@@ -153,7 +153,7 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.44,
+      "score": 0.33,
       "label": "Risk-on"
     },
     "slow": {
@@ -213,9 +213,9 @@
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
         "value": "0.22%",
-        "ref5": "0.24%",
-        "ref20": "0.34%",
-        "signalFast": 0,
+        "ref5": "0.25%",
+        "ref20": "0.32%",
+        "signalFast": -1,
         "signalSlow": -1,
         "weight": 0.5
       }
@@ -252,7 +252,7 @@
         "ccy": "JPY",
         "net": 90615,
         "chg": -49103,
-        "pct": 82
+        "pct": 81
       },
       {
         "ccy": "CHF",
