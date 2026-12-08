@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:37:14.264Z",
+  "updatedAt": "2026-12-08T23:47:15.628Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -110,8 +110,8 @@
     },
     "y2": {
       "actual": 4.79,
-      "forecast": 4.72,
-      "date": "Dec 04",
+      "forecast": 4.73,
+      "date": "Dec 07",
       "src": "Treasury · vs 21-day avg"
     }
   },
@@ -183,57 +183,57 @@
   ],
   "risk": {
     "fast": {
-      "score": -0.11,
-      "label": "Mixed"
+      "score": -0.78,
+      "label": "Risk-off"
     },
     "slow": {
-      "score": 0.11,
-      "label": "Mixed"
+      "score": -0.78,
+      "label": "Risk-off"
     },
-    "score": 0.11,
-    "label": "Mixed",
-    "asOf": "Dec 04",
+    "score": -0.78,
+    "label": "Risk-off",
+    "asOf": "Dec 07",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "21.7",
-        "ref5": "19.9",
-        "ref20": "23.2",
+        "value": "23.3",
+        "ref5": "20.1",
+        "ref20": "23.3",
         "signalFast": -1,
-        "signalSlow": 1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.55%",
-        "ref5": "3.52%",
-        "ref20": "3.50%",
-        "signalFast": 0,
-        "signalSlow": 0,
+        "value": "3.63%",
+        "ref5": "3.53%",
+        "ref20": "3.52%",
+        "signalFast": -1,
+        "signalSlow": -1,
         "weight": 1
       },
       {
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,406",
-        "ref5": "7,371",
-        "ref20": "7,361",
-        "signalFast": 0,
-        "signalSlow": 1,
+        "value": "7,223",
+        "ref5": "7,346",
+        "ref20": "7,350",
+        "signalFast": -1,
+        "signalSlow": -1,
         "weight": 1
       },
       {
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.76",
-        "ref5": "106.17",
-        "ref20": "106.77",
+        "value": "105.68",
+        "ref5": "106.04",
+        "ref20": "106.60",
         "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
@@ -242,10 +242,10 @@
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.22%",
-        "ref5": "0.19%",
-        "ref20": "0.38%",
-        "signalFast": 1,
+        "value": "0.18%",
+        "ref5": "0.22%",
+        "ref20": "0.35%",
+        "signalFast": -1,
         "signalSlow": -1,
         "weight": 0.5
       }
@@ -305,11 +305,11 @@
     ]
   },
   "dxy": {
-    "value": 104.679,
-    "ema": 103.888,
-    "emaPrev": 103.295,
+    "value": 104.859,
+    "ema": 103.98,
+    "emaPrev": 103.39,
     "trend": 1,
-    "asOf": "Dec 07"
+    "asOf": "Dec 08"
   },
   "unmatched": [
     "Federal Funds Rate",
