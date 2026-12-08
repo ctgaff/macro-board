@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:07:07.987Z",
+  "updatedAt": "2026-12-08T02:37:14.264Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -23,7 +23,10 @@
       "date": "Nov 10",
       "src": "BLS",
       "period": "2026-09-01",
-      "pending": null
+      "pending": {
+        "forecast": 3.7,
+        "eventDate": "2026-12-10T08:30:00-05:00"
+      }
     },
     "ppi": {
       "actual": 6.524,
@@ -63,7 +66,10 @@
       "date": "Dec 03",
       "src": "Dept. of Labor",
       "period": "2026-11-28",
-      "pending": null
+      "pending": {
+        "forecast": 192,
+        "eventDate": "2026-12-10T08:30:00-05:00"
+      }
     },
     "adp": {
       "actual": 76,
@@ -103,58 +109,82 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.86,
-      "forecast": 4.71,
-      "date": "Dec 03",
+      "actual": 4.79,
+      "forecast": 4.72,
+      "date": "Dec 04",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
     {
-      "date": "Dec 04",
+      "date": "Dec 09",
+      "time": "14:00",
+      "name": "Federal Funds Rate",
+      "section": "Rates",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "date": "Dec 09",
+      "time": "14:00",
+      "name": "FOMC Economic Projections",
+      "section": "Rates",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "Dec 09",
+      "time": "14:00",
+      "name": "FOMC Statement",
+      "section": "Rates",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "Dec 09",
+      "time": "14:30",
+      "name": "FOMC Press Conference",
+      "section": "Rates",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "Dec 10",
       "time": "08:30",
-      "name": "Average Hourly Earnings m/m",
-      "section": "Jobs",
-      "forecast": "0.3%",
+      "name": "Core CPI m/m",
+      "section": "Inflation",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "Dec 10",
+      "time": "08:30",
+      "name": "Core CPI y/y",
+      "section": "Inflation",
+      "forecast": "2.9%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "Dec 10",
+      "time": "08:30",
+      "name": "CPI m/m",
+      "section": "Inflation",
+      "forecast": "-0.1%",
       "previous": "0.4%"
     },
     {
-      "date": "Dec 04",
+      "date": "Dec 10",
       "time": "08:30",
-      "name": "Non-Farm Employment Change",
-      "section": "Jobs",
-      "forecast": "92K",
-      "previous": "165K"
-    },
-    {
-      "date": "Dec 04",
-      "time": "08:30",
-      "name": "Unemployment Rate",
-      "section": "Jobs",
-      "forecast": "4.1%",
-      "previous": "4.1%"
-    },
-    {
-      "date": "Dec 04",
-      "time": "10:00",
-      "name": "Prelim UoM Consumer Sentiment",
-      "section": "Growth",
-      "forecast": "53.4",
-      "previous": "51.0"
-    },
-    {
-      "date": "Dec 04",
-      "time": "10:00",
-      "name": "Prelim UoM Inflation Expectations",
+      "name": "CPI y/y",
       "section": "Inflation",
-      "forecast": "—",
-      "previous": "4.3%"
+      "forecast": "3.7%",
+      "previous": "3.7%"
     }
   ],
   "risk": {
     "fast": {
-      "score": 0.33,
-      "label": "Risk-on"
+      "score": -0.11,
+      "label": "Mixed"
     },
     "slow": {
       "score": 0.11,
@@ -162,16 +192,16 @@
     },
     "score": 0.11,
     "label": "Mixed",
-    "asOf": "Dec 03",
+    "asOf": "Dec 04",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "18.5",
-        "ref5": "20.4",
-        "ref20": "23.4",
-        "signalFast": 1,
+        "value": "21.7",
+        "ref5": "19.9",
+        "ref20": "23.2",
+        "signalFast": -1,
         "signalSlow": 1,
         "weight": 1
       },
@@ -179,10 +209,10 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.48%",
-        "ref5": "3.55%",
+        "value": "3.55%",
+        "ref5": "3.52%",
         "ref20": "3.50%",
-        "signalFast": 1,
+        "signalFast": 0,
         "signalSlow": 0,
         "weight": 1
       },
@@ -201,9 +231,9 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.78",
-        "ref5": "106.12",
-        "ref20": "106.93",
+        "value": "105.76",
+        "ref5": "106.17",
+        "ref20": "106.77",
         "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
@@ -213,9 +243,9 @@
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
         "value": "0.22%",
-        "ref5": "0.25%",
-        "ref20": "0.32%",
-        "signalFast": -1,
+        "ref5": "0.19%",
+        "ref20": "0.38%",
+        "signalFast": 1,
         "signalSlow": -1,
         "weight": 0.5
       }
@@ -275,14 +305,20 @@
     ]
   },
   "dxy": {
-    "value": 105.204,
-    "ema": 103.805,
-    "emaPrev": 103.182,
+    "value": 104.679,
+    "ema": 103.888,
+    "emaPrev": 103.295,
     "trend": 1,
-    "asOf": "Dec 04"
+    "asOf": "Dec 07"
   },
   "unmatched": [
-    "Average Hourly Earnings m/m"
+    "Federal Funds Rate",
+    "FOMC Economic Projections",
+    "FOMC Statement",
+    "FOMC Press Conference",
+    "Core CPI m/m",
+    "Core CPI y/y",
+    "CPI m/m"
   ],
   "missingForecast": []
 }
