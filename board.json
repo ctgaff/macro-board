@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:47:15.628Z",
+  "updatedAt": "2026-12-10T03:43:06.031Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -109,45 +109,13 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.79,
-      "forecast": 4.73,
-      "date": "Dec 07",
+      "actual": 4.83,
+      "forecast": 4.74,
+      "date": "Dec 08",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
-    {
-      "date": "Dec 09",
-      "time": "14:00",
-      "name": "Federal Funds Rate",
-      "section": "Rates",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "date": "Dec 09",
-      "time": "14:00",
-      "name": "FOMC Economic Projections",
-      "section": "Rates",
-      "forecast": "—",
-      "previous": "—"
-    },
-    {
-      "date": "Dec 09",
-      "time": "14:00",
-      "name": "FOMC Statement",
-      "section": "Rates",
-      "forecast": "—",
-      "previous": "—"
-    },
-    {
-      "date": "Dec 09",
-      "time": "14:30",
-      "name": "FOMC Press Conference",
-      "section": "Rates",
-      "forecast": "—",
-      "previous": "—"
-    },
     {
       "date": "Dec 10",
       "time": "08:30",
@@ -179,40 +147,48 @@
       "section": "Inflation",
       "forecast": "3.7%",
       "previous": "3.7%"
+    },
+    {
+      "date": "Dec 11",
+      "time": "14:00",
+      "name": "FOMC Member Waller Speaks",
+      "section": "Rates",
+      "forecast": "—",
+      "previous": "—"
     }
   ],
   "risk": {
     "fast": {
-      "score": -0.78,
+      "score": -0.56,
       "label": "Risk-off"
     },
     "slow": {
-      "score": -0.78,
+      "score": -0.33,
       "label": "Risk-off"
     },
-    "score": -0.78,
+    "score": -0.33,
     "label": "Risk-off",
-    "asOf": "Dec 07",
+    "asOf": "Dec 08",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "23.3",
-        "ref5": "20.1",
-        "ref20": "23.3",
+        "value": "21.8",
+        "ref5": "20.7",
+        "ref20": "23.4",
         "signalFast": -1,
-        "signalSlow": 0,
+        "signalSlow": 1,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.63%",
-        "ref5": "3.53%",
-        "ref20": "3.52%",
-        "signalFast": -1,
+        "value": "3.60%",
+        "ref5": "3.55%",
+        "ref20": "3.53%",
+        "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
       },
@@ -220,9 +196,9 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,223",
-        "ref5": "7,346",
-        "ref20": "7,350",
+        "value": "7,257",
+        "ref5": "7,317",
+        "ref20": "7,336",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -231,20 +207,20 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.68",
-        "ref5": "106.04",
-        "ref20": "106.60",
+        "value": "106.25",
+        "ref5": "105.91",
+        "ref20": "106.45",
         "signalFast": 0,
-        "signalSlow": -1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.18%",
-        "ref5": "0.22%",
-        "ref20": "0.35%",
+        "value": "0.14%",
+        "ref5": "0.21%",
+        "ref20": "0.32%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 0.5
@@ -305,11 +281,11 @@
     ]
   },
   "dxy": {
-    "value": 104.859,
-    "ema": 103.98,
-    "emaPrev": 103.39,
+    "value": 104.636,
+    "ema": 104.043,
+    "emaPrev": 103.525,
     "trend": 1,
-    "asOf": "Dec 08"
+    "asOf": "Dec 09"
   },
   "unmatched": [
     "Federal Funds Rate",
