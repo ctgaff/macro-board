@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:11:25.263Z",
+  "updatedAt": "2026-12-12T06:10:33.076Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -104,8 +104,8 @@
     },
     "y2": {
       "actual": 4.78,
-      "forecast": 4.76,
-      "date": "Dec 09",
+      "forecast": 4.77,
+      "date": "Dec 10",
       "src": "Treasury · vs 21-day avg"
     }
   },
@@ -121,35 +121,35 @@
   ],
   "risk": {
     "fast": {
-      "score": -0.33,
+      "score": -0.78,
       "label": "Risk-off"
     },
     "slow": {
-      "score": -0.33,
+      "score": -1,
       "label": "Risk-off"
     },
-    "score": -0.33,
+    "score": -1,
     "label": "Risk-off",
-    "asOf": "Dec 09",
+    "asOf": "Dec 10",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "20.7",
-        "ref5": "21.2",
-        "ref20": "23.6",
-        "signalFast": 0,
-        "signalSlow": 1,
+        "value": "26.2",
+        "ref5": "22.7",
+        "ref20": "24.0",
+        "signalFast": -1,
+        "signalSlow": -1,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.65%",
-        "ref5": "3.58%",
-        "ref20": "3.55%",
+        "value": "3.76%",
+        "ref5": "3.64%",
+        "ref20": "3.58%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -158,10 +158,10 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,258",
-        "ref5": "7,288",
-        "ref20": "7,322",
-        "signalFast": 0,
+        "value": "7,066",
+        "ref5": "7,170",
+        "ref20": "7,268",
+        "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
       },
@@ -169,20 +169,20 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "106.14",
-        "ref5": "105.92",
-        "ref20": "106.31",
+        "value": "105.32",
+        "ref5": "105.83",
+        "ref20": "106.15",
         "signalFast": 0,
-        "signalSlow": 0,
+        "signalSlow": -1,
         "weight": 1
       },
       {
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.15%",
+        "value": "0.14%",
         "ref5": "0.22%",
-        "ref20": "0.25%",
+        "ref20": "0.24%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 0.5
@@ -190,64 +190,64 @@
     ]
   },
   "cot": {
-    "asOf": "Dec 01",
+    "asOf": "Dec 08",
     "ccys": [
       {
         "ccy": "NZD",
-        "net": -58758,
-        "chg": 4456,
-        "pct": 4
+        "net": -52069,
+        "chg": 6689,
+        "pct": 13
       },
       {
         "ccy": "AUD",
-        "net": -167381,
-        "chg": 17447,
-        "pct": 2
+        "net": -95822,
+        "chg": 71559,
+        "pct": 10
       },
       {
         "ccy": "EUR",
-        "net": -95094,
-        "chg": 27810,
+        "net": -82516,
+        "chg": 12578,
         "pct": 6
       },
       {
         "ccy": "GBP",
-        "net": -36015,
-        "chg": 598,
-        "pct": 32
+        "net": -10735,
+        "chg": 25280,
+        "pct": 47
       },
       {
         "ccy": "JPY",
-        "net": 90615,
-        "chg": -49103,
-        "pct": 81
+        "net": 40557,
+        "chg": -50058,
+        "pct": 64
       },
       {
         "ccy": "CHF",
-        "net": -8252,
-        "chg": -4217,
-        "pct": 94
+        "net": -20487,
+        "chg": -12235,
+        "pct": 85
       },
       {
         "ccy": "CAD",
-        "net": -65095,
-        "chg": -30124,
-        "pct": 69
+        "net": -105031,
+        "chg": -39936,
+        "pct": 44
       },
       {
         "ccy": "USD",
-        "net": 12502,
-        "chg": -649,
-        "pct": 72
+        "net": 11746,
+        "chg": -756,
+        "pct": 71
       }
     ]
   },
   "dxy": {
-    "value": 104.894,
-    "ema": 104.124,
-    "emaPrev": 103.657,
+    "value": 105.188,
+    "ema": 104.225,
+    "emaPrev": 103.805,
     "trend": 1,
-    "asOf": "Dec 10"
+    "asOf": "Dec 11"
   },
   "unmatched": [
     "Federal Funds Rate",
