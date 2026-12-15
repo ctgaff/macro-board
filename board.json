@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:10:33.076Z",
+  "updatedAt": "2026-12-15T10:20:15.187Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -15,7 +15,10 @@
       "date": "Nov 17",
       "src": "Census Bureau",
       "period": "2026-10-01",
-      "pending": null
+      "pending": {
+        "forecast": 0,
+        "eventDate": "2026-12-16T08:30:00-05:00"
+      }
     },
     "cpi": {
       "actual": 3.677,
@@ -63,7 +66,10 @@
       "date": "Dec 10",
       "src": "Dept. of Labor",
       "period": "2026-12-05",
-      "pending": null
+      "pending": {
+        "forecast": 195,
+        "eventDate": "2026-12-17T08:30:00-05:00"
+      }
     },
     "adp": {
       "actual": 76,
@@ -103,20 +109,68 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.78,
+      "actual": 4.74,
       "forecast": 4.77,
-      "date": "Dec 10",
+      "date": "Dec 11",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
     {
-      "date": "Dec 11",
-      "time": "14:00",
-      "name": "FOMC Member Waller Speaks",
+      "date": "Dec 15",
+      "time": "08:30",
+      "name": "Core PPI m/m",
+      "section": "Inflation",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "Dec 15",
+      "time": "08:30",
+      "name": "PPI m/m",
+      "section": "Inflation",
+      "forecast": "-0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "Dec 16",
+      "time": "08:30",
+      "name": "Core Retail Sales m/m",
+      "section": "Growth",
+      "forecast": "-0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "Dec 16",
+      "time": "08:30",
+      "name": "Retail Sales m/m",
+      "section": "Growth",
+      "forecast": "0.0%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "Dec 17",
+      "time": "08:30",
+      "name": "Philly Fed Manufacturing Index",
       "section": "Rates",
+      "forecast": "12.3",
+      "previous": "6.3"
+    },
+    {
+      "date": "Dec 18",
+      "time": "10:00",
+      "name": "Revised UoM Consumer Sentiment",
+      "section": "Growth",
+      "forecast": "55.8",
+      "previous": "55.7"
+    },
+    {
+      "date": "Dec 18",
+      "time": "10:00",
+      "name": "Revised UoM Inflation Expectations",
+      "section": "Inflation",
       "forecast": "—",
-      "previous": "—"
+      "previous": "3.5%"
     }
   ],
   "risk": {
@@ -125,31 +179,31 @@
       "label": "Risk-off"
     },
     "slow": {
-      "score": -1,
+      "score": -0.56,
       "label": "Risk-off"
     },
-    "score": -1,
+    "score": -0.56,
     "label": "Risk-off",
-    "asOf": "Dec 10",
+    "asOf": "Dec 11",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "26.2",
-        "ref5": "22.7",
-        "ref20": "24.0",
-        "signalFast": -1,
-        "signalSlow": -1,
+        "value": "23.3",
+        "ref5": "23.1",
+        "ref20": "24.2",
+        "signalFast": 0,
+        "signalSlow": 1,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.76%",
-        "ref5": "3.64%",
-        "ref20": "3.58%",
+        "value": "3.80%",
+        "ref5": "3.69%",
+        "ref20": "3.61%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -169,10 +223,10 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.32",
-        "ref5": "105.83",
-        "ref20": "106.15",
-        "signalFast": 0,
+        "value": "104.97",
+        "ref5": "105.67",
+        "ref20": "106.00",
+        "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
       },
@@ -182,7 +236,7 @@
         "note": "Steepening = risk-on",
         "value": "0.14%",
         "ref5": "0.22%",
-        "ref20": "0.24%",
+        "ref20": "0.27%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 0.5
@@ -243,20 +297,16 @@
     ]
   },
   "dxy": {
-    "value": 105.188,
-    "ema": 104.225,
-    "emaPrev": 103.805,
+    "value": 105.808,
+    "ema": 104.376,
+    "emaPrev": 103.888,
     "trend": 1,
-    "asOf": "Dec 11"
+    "asOf": "Dec 14"
   },
   "unmatched": [
-    "Federal Funds Rate",
-    "FOMC Economic Projections",
-    "FOMC Statement",
-    "FOMC Press Conference",
-    "Core CPI m/m",
-    "Core CPI y/y",
-    "CPI m/m"
+    "Core PPI m/m",
+    "PPI m/m",
+    "Core Retail Sales m/m"
   ],
   "missingForecast": []
 }
