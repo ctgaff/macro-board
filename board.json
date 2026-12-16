@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:07:44.031Z",
+  "updatedAt": "2026-12-16T21:24:40.073Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -10,15 +10,12 @@
       "pending": null
     },
     "retail": {
-      "actual": 0.212,
-      "forecast": 0.1,
-      "date": "Nov 17",
+      "actual": 0.006,
+      "forecast": 0,
+      "date": "Dec 16",
       "src": "Census Bureau",
-      "period": "2026-10-01",
-      "pending": {
-        "forecast": 0,
-        "eventDate": "2026-12-16T08:30:00-05:00"
-      }
+      "period": "2026-11-01",
+      "pending": null
     },
     "cpi": {
       "actual": 3.677,
@@ -109,29 +106,13 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.72,
-      "forecast": 4.76,
-      "date": "Dec 14",
+      "actual": 4.67,
+      "forecast": 4.75,
+      "date": "Dec 15",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
-    {
-      "date": "Dec 16",
-      "time": "08:30",
-      "name": "Core Retail Sales m/m",
-      "section": "Growth",
-      "forecast": "-0.1%",
-      "previous": "0.6%"
-    },
-    {
-      "date": "Dec 16",
-      "time": "08:30",
-      "name": "Retail Sales m/m",
-      "section": "Growth",
-      "forecast": "0.0%",
-      "previous": "0.2%"
-    },
     {
       "date": "Dec 17",
       "time": "08:30",
@@ -163,31 +144,31 @@
       "label": "Risk-off"
     },
     "slow": {
-      "score": -0.78,
+      "score": -1,
       "label": "Risk-off"
     },
-    "score": -0.78,
+    "score": -1,
     "label": "Risk-off",
-    "asOf": "Dec 14",
+    "asOf": "Dec 15",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "24.6",
-        "ref5": "23.3",
+        "value": "25.4",
+        "ref5": "24.0",
         "ref20": "24.3",
         "signalFast": -1,
-        "signalSlow": 0,
+        "signalSlow": -1,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.85%",
-        "ref5": "3.73%",
-        "ref20": "3.63%",
+        "value": "3.91%",
+        "ref5": "3.79%",
+        "ref20": "3.66%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -207,9 +188,9 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "104.39",
-        "ref5": "105.41",
-        "ref20": "105.86",
+        "value": "103.70",
+        "ref5": "104.90",
+        "ref20": "105.68",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -228,64 +209,64 @@
     ]
   },
   "cot": {
-    "asOf": "Dec 08",
+    "asOf": "Dec 14",
     "ccys": [
       {
         "ccy": "NZD",
-        "net": -52069,
-        "chg": 6689,
-        "pct": 13
+        "net": -46273,
+        "chg": 5796,
+        "pct": 24
       },
       {
         "ccy": "AUD",
-        "net": -95822,
-        "chg": 71559,
-        "pct": 10
+        "net": -78962,
+        "chg": 16860,
+        "pct": 20
       },
       {
         "ccy": "EUR",
-        "net": -82516,
-        "chg": 12578,
-        "pct": 6
+        "net": -75755,
+        "chg": 6761,
+        "pct": 7
       },
       {
         "ccy": "GBP",
-        "net": -10735,
-        "chg": 25280,
-        "pct": 47
+        "net": -13380,
+        "chg": -2645,
+        "pct": 45
       },
       {
         "ccy": "JPY",
-        "net": 40557,
-        "chg": -50058,
-        "pct": 64
+        "net": 14778,
+        "chg": -25779,
+        "pct": 56
       },
       {
         "ccy": "CHF",
-        "net": -20487,
-        "chg": -12235,
-        "pct": 85
+        "net": -23708,
+        "chg": -3221,
+        "pct": 72
       },
       {
         "ccy": "CAD",
-        "net": -105031,
-        "chg": -39936,
-        "pct": 44
+        "net": -122048,
+        "chg": -17017,
+        "pct": 35
       },
       {
         "ccy": "USD",
-        "net": 11746,
-        "chg": -756,
-        "pct": 71
+        "net": 17502,
+        "chg": 5756,
+        "pct": 91
       }
     ]
   },
   "dxy": {
-    "value": 106.041,
-    "ema": 104.535,
-    "emaPrev": 103.98,
+    "value": 106.309,
+    "ema": 104.704,
+    "emaPrev": 104.043,
     "trend": 1,
-    "asOf": "Dec 15"
+    "asOf": "Dec 16"
   },
   "unmatched": [
     "Core PPI m/m",
