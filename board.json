@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:20:15.187Z",
+  "updatedAt": "2026-12-16T06:07:44.031Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -29,11 +29,11 @@
       "pending": null
     },
     "ppi": {
-      "actual": 6.524,
+      "actual": 5.744,
       "forecast": 5.3,
-      "date": "Nov 13",
+      "date": "Dec 15",
       "src": "BLS",
-      "period": "2026-10-01",
+      "period": "2026-11-01",
       "pending": null
     },
     "pce": {
@@ -109,29 +109,13 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.74,
-      "forecast": 4.77,
-      "date": "Dec 11",
+      "actual": 4.72,
+      "forecast": 4.76,
+      "date": "Dec 14",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
-    {
-      "date": "Dec 15",
-      "time": "08:30",
-      "name": "Core PPI m/m",
-      "section": "Inflation",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "date": "Dec 15",
-      "time": "08:30",
-      "name": "PPI m/m",
-      "section": "Inflation",
-      "forecast": "-0.1%",
-      "previous": "0.3%"
-    },
     {
       "date": "Dec 16",
       "time": "08:30",
@@ -175,35 +159,35 @@
   ],
   "risk": {
     "fast": {
-      "score": -0.78,
+      "score": -0.89,
       "label": "Risk-off"
     },
     "slow": {
-      "score": -0.56,
+      "score": -0.78,
       "label": "Risk-off"
     },
-    "score": -0.56,
+    "score": -0.78,
     "label": "Risk-off",
-    "asOf": "Dec 11",
+    "asOf": "Dec 14",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "23.3",
-        "ref5": "23.1",
-        "ref20": "24.2",
-        "signalFast": 0,
-        "signalSlow": 1,
+        "value": "24.6",
+        "ref5": "23.3",
+        "ref20": "24.3",
+        "signalFast": -1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.80%",
-        "ref5": "3.69%",
-        "ref20": "3.61%",
+        "value": "3.85%",
+        "ref5": "3.73%",
+        "ref20": "3.63%",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -212,9 +196,9 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,066",
-        "ref5": "7,170",
-        "ref20": "7,268",
+        "value": "6,893",
+        "ref5": "7,050",
+        "ref20": "7,213",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -223,9 +207,9 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "104.97",
-        "ref5": "105.67",
-        "ref20": "106.00",
+        "value": "104.39",
+        "ref5": "105.41",
+        "ref20": "105.86",
         "signalFast": -1,
         "signalSlow": -1,
         "weight": 1
@@ -234,10 +218,10 @@
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.14%",
-        "ref5": "0.22%",
-        "ref20": "0.27%",
-        "signalFast": -1,
+        "value": "0.17%",
+        "ref5": "0.18%",
+        "ref20": "0.29%",
+        "signalFast": 0,
         "signalSlow": -1,
         "weight": 0.5
       }
@@ -297,11 +281,11 @@
     ]
   },
   "dxy": {
-    "value": 105.808,
-    "ema": 104.376,
-    "emaPrev": 103.888,
+    "value": 106.041,
+    "ema": 104.535,
+    "emaPrev": 103.98,
     "trend": 1,
-    "asOf": "Dec 14"
+    "asOf": "Dec 15"
   },
   "unmatched": [
     "Core PPI m/m",
