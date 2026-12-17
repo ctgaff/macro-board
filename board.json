@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:04:24.603Z",
+  "updatedAt": "2026-12-17T22:31:06.565Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -103,9 +103,9 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.67,
+      "actual": 4.71,
       "forecast": 4.75,
-      "date": "Dec 15",
+      "date": "Dec 16",
       "src": "Treasury · vs 21-day avg"
     }
   },
@@ -188,9 +188,9 @@
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.19%",
-        "ref5": "0.14%",
-        "ref20": "0.30%",
+        "value": "0.18%",
+        "ref5": "0.15%",
+        "ref20": "0.27%",
         "signalFast": 1,
         "signalSlow": -1,
         "weight": 0.5
