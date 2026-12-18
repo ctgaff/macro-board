@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:48:06.944Z",
+  "updatedAt": "2026-12-18T17:54:23.514Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -129,58 +129,58 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.11,
-      "label": "Mixed"
+      "score": 0.78,
+      "label": "Risk-on"
     },
     "slow": {
-      "score": -0.78,
-      "label": "Risk-off"
+      "score": -0.11,
+      "label": "Mixed"
     },
-    "score": -0.78,
-    "label": "Risk-off",
-    "asOf": "Dec 16",
+    "score": -0.11,
+    "label": "Mixed",
+    "asOf": "Dec 17",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "23.8",
-        "ref5": "24.7",
-        "ref20": "24.2",
+        "value": "20.4",
+        "ref5": "23.5",
+        "ref20": "23.8",
         "signalFast": 1,
-        "signalSlow": 0,
+        "signalSlow": 1,
         "weight": 1
       },
       {
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.89%",
-        "ref5": "3.84%",
-        "ref20": "3.68%",
-        "signalFast": 0,
-        "signalSlow": -1,
+        "value": "3.71%",
+        "ref5": "3.83%",
+        "ref20": "3.69%",
+        "signalFast": 1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "6,974",
-        "ref5": "6,993",
-        "ref20": "7,194",
-        "signalFast": 0,
-        "signalSlow": -1,
+        "value": "7,197",
+        "ref5": "7,023",
+        "ref20": "7,188",
+        "signalFast": 1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "103.81",
-        "ref5": "104.44",
-        "ref20": "105.50",
-        "signalFast": -1,
+        "value": "104.47",
+        "ref5": "104.27",
+        "ref20": "105.44",
+        "signalFast": 0,
         "signalSlow": -1,
         "weight": 1
       },
@@ -251,11 +251,11 @@
     ]
   },
   "dxy": {
-    "value": 106.15,
-    "ema": 104.841,
-    "emaPrev": 104.124,
+    "value": 106.176,
+    "ema": 104.968,
+    "emaPrev": 104.225,
     "trend": 1,
-    "asOf": "Dec 17"
+    "asOf": "Dec 18"
   },
   "unmatched": [
     "Core PPI m/m",
