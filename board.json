@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:42:17.726Z",
+  "updatedAt": "2026-12-21T21:18:14.794Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -7,7 +7,10 @@
       "date": "Nov 25",
       "src": "BEA",
       "period": "2026-07-01",
-      "pending": null
+      "pending": {
+        "forecast": 4.3,
+        "eventDate": "2026-12-23T08:30:00-05:00"
+      }
     },
     "retail": {
       "actual": 0.006,
@@ -63,7 +66,10 @@
       "date": "Dec 17",
       "src": "Dept. of Labor",
       "period": "2026-12-12",
-      "pending": null
+      "pending": {
+        "forecast": 190,
+        "eventDate": "2026-12-24T08:30:00-05:00"
+      }
     },
     "adp": {
       "actual": 76,
@@ -100,53 +106,72 @@
       "forecast": 92.4,
       "date": "Sep 29",
       "src": "Conference Board",
-      "pending": null
+      "pending": {
+        "forecast": 101.6,
+        "eventDate": "2026-12-22T10:00:00-05:00"
+      }
     },
     "y2": {
       "actual": 4.81,
       "forecast": 4.75,
-      "date": "Dec 17",
+      "date": "Dec 18",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
     {
-      "date": "Dec 18",
+      "date": "Dec 22",
       "time": "10:00",
-      "name": "Revised UoM Consumer Sentiment",
+      "name": "CB Consumer Confidence",
       "section": "Growth",
-      "forecast": "55.8",
-      "previous": "55.7"
+      "forecast": "101.6",
+      "previous": "103.3"
     },
     {
-      "date": "Dec 18",
-      "time": "10:00",
-      "name": "Revised UoM Inflation Expectations",
+      "date": "Dec 23",
+      "time": "08:30",
+      "name": "Core PCE Price Index m/m",
       "section": "Inflation",
-      "forecast": "—",
-      "previous": "3.5%"
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "Dec 23",
+      "time": "08:30",
+      "name": "Final GDP q/q",
+      "section": "Growth",
+      "forecast": "4.3%",
+      "previous": "4.3%"
+    },
+    {
+      "date": "Dec 23",
+      "time": "08:30",
+      "name": "Final GDP Price Index q/q",
+      "section": "Growth",
+      "forecast": "1.9%",
+      "previous": "1.9%"
     }
   ],
   "risk": {
     "fast": {
-      "score": 0.78,
+      "score": 1,
       "label": "Risk-on"
     },
     "slow": {
-      "score": -0.11,
+      "score": 0.11,
       "label": "Mixed"
     },
-    "score": -0.11,
+    "score": 0.11,
     "label": "Mixed",
-    "asOf": "Dec 17",
+    "asOf": "Dec 18",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "20.4",
-        "ref5": "23.5",
-        "ref20": "23.8",
+        "value": "17.4",
+        "ref5": "22.3",
+        "ref20": "22.9",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -155,9 +180,9 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.71%",
-        "ref5": "3.83%",
-        "ref20": "3.69%",
+        "value": "3.65%",
+        "ref5": "3.80%",
+        "ref20": "3.68%",
         "signalFast": 1,
         "signalSlow": 0,
         "weight": 1
@@ -166,21 +191,21 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,197",
-        "ref5": "7,023",
-        "ref20": "7,188",
+        "value": "7,301",
+        "ref5": "7,070",
+        "ref20": "7,194",
         "signalFast": 1,
-        "signalSlow": 0,
+        "signalSlow": 1,
         "weight": 1
       },
       {
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "104.47",
-        "ref5": "104.27",
-        "ref20": "105.44",
-        "signalFast": 0,
+        "value": "104.77",
+        "ref5": "104.23",
+        "ref20": "105.41",
+        "signalFast": 1,
         "signalSlow": -1,
         "weight": 1
       },
@@ -251,16 +276,14 @@
     ]
   },
   "dxy": {
-    "value": 106.176,
-    "ema": 104.968,
-    "emaPrev": 104.225,
+    "value": 106.14,
+    "ema": 105.08,
+    "emaPrev": 104.376,
     "trend": 1,
-    "asOf": "Dec 18"
+    "asOf": "Dec 21"
   },
   "unmatched": [
-    "Core PPI m/m",
-    "PPI m/m",
-    "Core Retail Sales m/m"
+    "Core PCE Price Index m/m"
   ],
   "missingForecast": []
 }
