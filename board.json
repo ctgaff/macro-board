@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:52:32.926Z",
+  "updatedAt": "2026-12-22T19:39:14.883Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -103,13 +103,10 @@
     },
     "conf": {
       "actual": 81.9,
-      "forecast": 92.4,
+      "forecast": 101.6,
       "date": "Sep 29",
       "src": "Conference Board",
-      "pending": {
-        "forecast": 101.6,
-        "eventDate": "2026-12-22T10:00:00-05:00"
-      }
+      "pending": null
     },
     "y2": {
       "actual": 4.81,
@@ -119,14 +116,6 @@
     }
   },
   "upcoming": [
-    {
-      "date": "Dec 22",
-      "time": "10:00",
-      "name": "CB Consumer Confidence",
-      "section": "Growth",
-      "forecast": "101.6",
-      "previous": "103.3"
-    },
     {
       "date": "Dec 23",
       "time": "08:30",
@@ -158,20 +147,20 @@
       "label": "Risk-on"
     },
     "slow": {
-      "score": 0.11,
-      "label": "Mixed"
+      "score": 0.56,
+      "label": "Risk-on"
     },
-    "score": 0.11,
-    "label": "Mixed",
-    "asOf": "Dec 18",
+    "score": 0.56,
+    "label": "Risk-on",
+    "asOf": "Dec 21",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "17.4",
-        "ref5": "22.3",
-        "ref20": "22.9",
+        "value": "17.0",
+        "ref5": "20.8",
+        "ref20": "22.4",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -180,20 +169,20 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.65%",
-        "ref5": "3.80%",
+        "value": "3.57%",
+        "ref5": "3.75%",
         "ref20": "3.68%",
         "signalFast": 1,
-        "signalSlow": 0,
+        "signalSlow": 1,
         "weight": 1
       },
       {
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,301",
-        "ref5": "7,070",
-        "ref20": "7,194",
+        "value": "7,349",
+        "ref5": "7,143",
+        "ref20": "7,216",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -202,11 +191,11 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "104.77",
-        "ref5": "104.23",
-        "ref20": "105.41",
+        "value": "105.02",
+        "ref5": "104.35",
+        "ref20": "105.38",
         "signalFast": 1,
-        "signalSlow": -1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
@@ -276,11 +265,11 @@
     ]
   },
   "dxy": {
-    "value": 106.14,
-    "ema": 105.08,
-    "emaPrev": 104.376,
+    "value": 106.209,
+    "ema": 105.188,
+    "emaPrev": 104.535,
     "trend": 1,
-    "asOf": "Dec 21"
+    "asOf": "Dec 22"
   },
   "unmatched": [
     "Core PCE Price Index m/m"
