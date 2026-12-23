@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:19:35.559Z",
+  "updatedAt": "2026-12-23T23:51:40.259Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -103,9 +103,9 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.86,
-      "forecast": 4.75,
-      "date": "Dec 21",
+      "actual": 4.85,
+      "forecast": 4.76,
+      "date": "Dec 22",
       "src": "Treasury · vs 21-day avg"
     }
   },
@@ -197,8 +197,8 @@
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
         "value": "0.17%",
-        "ref5": "0.17%",
-        "ref20": "0.29%",
+        "ref5": "0.19%",
+        "ref20": "0.28%",
         "signalFast": 0,
         "signalSlow": -1,
         "weight": 0.5
@@ -206,54 +206,54 @@
     ]
   },
   "cot": {
-    "asOf": "Dec 16",
+    "asOf": "Dec 21",
     "ccys": [
       {
         "ccy": "NZD",
-        "net": -45911,
-        "chg": 362,
-        "pct": 25
+        "net": -45021,
+        "chg": 890,
+        "pct": 27
       },
       {
         "ccy": "AUD",
-        "net": -88451,
-        "chg": -9489,
-        "pct": 13
+        "net": -99527,
+        "chg": -11076,
+        "pct": 9
       },
       {
         "ccy": "EUR",
-        "net": -80294,
-        "chg": -4539,
-        "pct": 7
+        "net": -83079,
+        "chg": -2785,
+        "pct": 6
       },
       {
         "ccy": "GBP",
-        "net": -10105,
-        "chg": 3275,
-        "pct": 48
+        "net": -20938,
+        "chg": -10833,
+        "pct": 42
       },
       {
         "ccy": "JPY",
-        "net": 4824,
-        "chg": -9954,
-        "pct": 51
+        "net": 17512,
+        "chg": 12688,
+        "pct": 57
       },
       {
         "ccy": "CHF",
-        "net": -20840,
-        "chg": 2868,
-        "pct": 84
+        "net": -21578,
+        "chg": -738,
+        "pct": 82
       },
       {
         "ccy": "CAD",
-        "net": -126089,
-        "chg": -4041,
-        "pct": 34
+        "net": -138684,
+        "chg": -12595,
+        "pct": 27
       },
       {
         "ccy": "USD",
-        "net": 17617,
-        "chg": 115,
+        "net": 18371,
+        "chg": 754,
         "pct": 94
       }
     ]
