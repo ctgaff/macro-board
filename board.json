@@ -1,16 +1,13 @@
 {
-  "updatedAt": "2026-12-22T23:57:51.011Z",
+  "updatedAt": "2026-12-23T19:19:35.559Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
-      "forecast": 3.5,
-      "date": "Nov 25",
+      "forecast": 4.3,
+      "date": "Dec 23",
       "src": "BEA",
       "period": "2026-07-01",
-      "pending": {
-        "forecast": 4.3,
-        "eventDate": "2026-12-23T08:30:00-05:00"
-      }
+      "pending": null
     },
     "retail": {
       "actual": 0.006,
@@ -37,11 +34,11 @@
       "pending": null
     },
     "pce": {
-      "actual": 3.845,
+      "actual": 3.75,
       "forecast": 3.3,
-      "date": "Nov 25",
+      "date": "Dec 23",
       "src": "BEA",
-      "period": "2026-10-01",
+      "period": "2026-11-01",
       "pending": null
     },
     "nfp": {
@@ -62,14 +59,11 @@
     },
     "claims": {
       "actual": 181,
-      "forecast": 195,
+      "forecast": 190,
       "date": "Dec 17",
       "src": "Dept. of Labor",
       "period": "2026-12-12",
-      "pending": {
-        "forecast": 190,
-        "eventDate": "2026-12-24T08:30:00-05:00"
-      }
+      "pending": null
     },
     "adp": {
       "actual": 76,
@@ -143,7 +137,7 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.89,
+      "score": 0.67,
       "label": "Risk-on"
     },
     "slow": {
@@ -152,15 +146,15 @@
     },
     "score": 0.56,
     "label": "Risk-on",
-    "asOf": "Dec 21",
+    "asOf": "Dec 22",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "17.0",
-        "ref5": "20.8",
-        "ref20": "22.4",
+        "value": "17.4",
+        "ref5": "19.2",
+        "ref20": "22.0",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -169,9 +163,9 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.57%",
-        "ref5": "3.75%",
-        "ref20": "3.68%",
+        "value": "3.58%",
+        "ref5": "3.68%",
+        "ref20": "3.67%",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -180,9 +174,9 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,349",
-        "ref5": "7,143",
-        "ref20": "7,216",
+        "value": "7,318",
+        "ref5": "7,228",
+        "ref20": "7,220",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -191,10 +185,10 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.02",
-        "ref5": "104.35",
-        "ref20": "105.38",
-        "signalFast": 1,
+        "value": "105.09",
+        "ref5": "104.63",
+        "ref20": "105.40",
+        "signalFast": 0,
         "signalSlow": 0,
         "weight": 1
       },
@@ -265,11 +259,11 @@
     ]
   },
   "dxy": {
-    "value": 106.209,
-    "ema": 105.188,
-    "emaPrev": 104.535,
+    "value": 106.323,
+    "ema": 105.296,
+    "emaPrev": 104.704,
     "trend": 1,
-    "asOf": "Dec 22"
+    "asOf": "Dec 23"
   },
   "unmatched": [
     "Core PCE Price Index m/m"
