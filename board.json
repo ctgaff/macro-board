@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:51:40.259Z",
+  "updatedAt": "2026-12-24T19:15:48.694Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -60,9 +60,9 @@
     "claims": {
       "actual": 181,
       "forecast": 190,
-      "date": "Dec 17",
+      "date": "Dec 24",
       "src": "Dept. of Labor",
-      "period": "2026-12-12",
+      "period": "2026-12-19",
       "pending": null
     },
     "adp": {
@@ -137,7 +137,7 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.67,
+      "score": 0.89,
       "label": "Risk-on"
     },
     "slow": {
@@ -146,15 +146,15 @@
     },
     "score": 0.56,
     "label": "Risk-on",
-    "asOf": "Dec 22",
+    "asOf": "Dec 23",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "17.4",
-        "ref5": "19.2",
-        "ref20": "22.0",
+        "value": "15.7",
+        "ref5": "17.6",
+        "ref20": "21.3",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -163,9 +163,9 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.58%",
-        "ref5": "3.68%",
-        "ref20": "3.67%",
+        "value": "3.55%",
+        "ref5": "3.61%",
+        "ref20": "3.66%",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -174,9 +174,9 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,318",
-        "ref5": "7,228",
-        "ref20": "7,220",
+        "value": "7,378",
+        "ref5": "7,309",
+        "ref20": "7,229",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -185,10 +185,10 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.09",
-        "ref5": "104.63",
+        "value": "105.54",
+        "ref5": "104.98",
         "ref20": "105.40",
-        "signalFast": 0,
+        "signalFast": 1,
         "signalSlow": 0,
         "weight": 1
       },
@@ -259,11 +259,11 @@
     ]
   },
   "dxy": {
-    "value": 106.323,
-    "ema": 105.296,
-    "emaPrev": 104.704,
+    "value": 106.211,
+    "ema": 105.383,
+    "emaPrev": 104.841,
     "trend": 1,
-    "asOf": "Dec 23"
+    "asOf": "Dec 24"
   },
   "unmatched": [
     "Core PCE Price Index m/m"
