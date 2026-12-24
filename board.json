@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:15:48.694Z",
+  "updatedAt": "2026-12-24T23:47:50.526Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -141,10 +141,10 @@
       "label": "Risk-on"
     },
     "slow": {
-      "score": 0.56,
+      "score": 0.67,
       "label": "Risk-on"
     },
-    "score": 0.56,
+    "score": 0.67,
     "label": "Risk-on",
     "asOf": "Dec 23",
     "gauges": [
@@ -196,11 +196,11 @@
         "id": "curve",
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
-        "value": "0.17%",
-        "ref5": "0.19%",
-        "ref20": "0.28%",
+        "value": "0.19%",
+        "ref5": "0.18%",
+        "ref20": "0.24%",
         "signalFast": 0,
-        "signalSlow": -1,
+        "signalSlow": 0,
         "weight": 0.5
       }
     ]
