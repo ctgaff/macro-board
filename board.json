@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:34:09.586Z",
+  "updatedAt": "2026-12-28T23:01:00.579Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -63,7 +63,10 @@
       "date": "Dec 24",
       "src": "Dept. of Labor",
       "period": "2026-12-19",
-      "pending": null
+      "pending": {
+        "forecast": 188,
+        "eventDate": "2026-12-31T08:30:00-05:00"
+      }
     },
     "adp": {
       "actual": 76,
@@ -104,57 +107,41 @@
     },
     "y2": {
       "actual": 4.85,
-      "forecast": 4.76,
-      "date": "Dec 22",
+      "forecast": 4.78,
+      "date": "Dec 24",
       "src": "Treasury · vs 21-day avg"
     }
   },
   "upcoming": [
     {
-      "date": "Dec 23",
-      "time": "08:30",
-      "name": "Core PCE Price Index m/m",
-      "section": "Inflation",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "date": "Dec 23",
-      "time": "08:30",
-      "name": "Final GDP q/q",
-      "section": "Growth",
-      "forecast": "4.3%",
-      "previous": "4.3%"
-    },
-    {
-      "date": "Dec 23",
-      "time": "08:30",
-      "name": "Final GDP Price Index q/q",
-      "section": "Growth",
-      "forecast": "1.9%",
-      "previous": "1.9%"
+      "date": "Dec 30",
+      "time": "14:00",
+      "name": "FOMC Meeting Minutes",
+      "section": "Rates",
+      "forecast": "—",
+      "previous": "—"
     }
   ],
   "risk": {
     "fast": {
-      "score": 0.89,
+      "score": 0.44,
       "label": "Risk-on"
     },
     "slow": {
-      "score": 0.67,
+      "score": 0.56,
       "label": "Risk-on"
     },
-    "score": 0.67,
+    "score": 0.56,
     "label": "Risk-on",
-    "asOf": "Dec 23",
+    "asOf": "Dec 24",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "15.7",
-        "ref5": "17.6",
-        "ref20": "21.3",
+        "value": "14.8",
+        "ref5": "16.4",
+        "ref20": "20.7",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -163,10 +150,10 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.55%",
-        "ref5": "3.61%",
-        "ref20": "3.66%",
-        "signalFast": 1,
+        "value": "3.53%",
+        "ref5": "3.58%",
+        "ref20": "3.65%",
+        "signalFast": 0,
         "signalSlow": 1,
         "weight": 1
       },
@@ -174,9 +161,9 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,378",
-        "ref5": "7,309",
-        "ref20": "7,229",
+        "value": "7,431",
+        "ref5": "7,356",
+        "ref20": "7,241",
         "signalFast": 1,
         "signalSlow": 1,
         "weight": 1
@@ -185,10 +172,10 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.54",
-        "ref5": "104.98",
-        "ref20": "105.40",
-        "signalFast": 1,
+        "value": "105.69",
+        "ref5": "105.22",
+        "ref20": "105.36",
+        "signalFast": 0,
         "signalSlow": 0,
         "weight": 1
       },
@@ -197,10 +184,10 @@
         "name": "10y–2y curve",
         "note": "Steepening = risk-on",
         "value": "0.19%",
-        "ref5": "0.18%",
-        "ref20": "0.24%",
+        "ref5": "0.17%",
+        "ref20": "0.25%",
         "signalFast": 0,
-        "signalSlow": 0,
+        "signalSlow": -1,
         "weight": 0.5
       }
     ]
@@ -259,14 +246,14 @@
     ]
   },
   "dxy": {
-    "value": 106.211,
-    "ema": 105.383,
-    "emaPrev": 104.841,
+    "value": 106.361,
+    "ema": 105.476,
+    "emaPrev": 104.968,
     "trend": 1,
-    "asOf": "Dec 24"
+    "asOf": "Dec 28"
   },
   "unmatched": [
-    "Core PCE Price Index m/m"
+    "FOMC Meeting Minutes"
   ],
   "missingForecast": []
 }
