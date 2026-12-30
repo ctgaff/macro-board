@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:39:15.654Z",
+  "updatedAt": "2026-12-30T19:55:16.226Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -124,25 +124,25 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.56,
-      "label": "Risk-on"
+      "score": 0.11,
+      "label": "Mixed"
     },
     "slow": {
-      "score": 0.89,
+      "score": 0.67,
       "label": "Risk-on"
     },
-    "score": 0.89,
+    "score": 0.67,
     "label": "Risk-on",
-    "asOf": "Dec 28",
+    "asOf": "Dec 29",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "15.4",
-        "ref5": "16.1",
-        "ref20": "20.3",
-        "signalFast": 1,
+        "value": "15.6",
+        "ref5": "15.8",
+        "ref20": "20.0",
+        "signalFast": 0,
         "signalSlow": 1,
         "weight": 1
       },
@@ -150,8 +150,8 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.52%",
-        "ref5": "3.55%",
+        "value": "3.51%",
+        "ref5": "3.54%",
         "ref20": "3.64%",
         "signalFast": 0,
         "signalSlow": 1,
@@ -161,10 +161,10 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,419",
-        "ref5": "7,379",
-        "ref20": "7,247",
-        "signalFast": 1,
+        "value": "7,393",
+        "ref5": "7,388",
+        "ref20": "7,250",
+        "signalFast": 0,
         "signalSlow": 1,
         "weight": 1
       },
@@ -172,11 +172,11 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.93",
-        "ref5": "105.45",
-        "ref20": "105.38",
+        "value": "105.21",
+        "ref5": "105.49",
+        "ref20": "105.33",
         "signalFast": 0,
-        "signalSlow": 1,
+        "signalSlow": 0,
         "weight": 1
       },
       {
@@ -246,11 +246,11 @@
     ]
   },
   "dxy": {
-    "value": 106.505,
-    "ema": 105.574,
-    "emaPrev": 105.08,
+    "value": 107.014,
+    "ema": 105.711,
+    "emaPrev": 105.188,
     "trend": 1,
-    "asOf": "Dec 29"
+    "asOf": "Dec 30"
   },
   "unmatched": [
     "FOMC Meeting Minutes"
