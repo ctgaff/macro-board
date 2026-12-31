@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:20:05.163Z",
+  "updatedAt": "2026-12-31T20:15:02.330Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -58,15 +58,12 @@
       "pending": null
     },
     "claims": {
-      "actual": 181,
-      "forecast": 190,
-      "date": "Dec 24",
+      "actual": 188,
+      "forecast": 188,
+      "date": "Dec 31",
       "src": "Dept. of Labor",
-      "period": "2026-12-19",
-      "pending": {
-        "forecast": 188,
-        "eventDate": "2026-12-31T08:30:00-05:00"
-      }
+      "period": "2026-12-26",
+      "pending": null
     },
     "adp": {
       "actual": 76,
@@ -124,8 +121,8 @@
   ],
   "risk": {
     "fast": {
-      "score": 0.11,
-      "label": "Mixed"
+      "score": -0.33,
+      "label": "Risk-off"
     },
     "slow": {
       "score": 0.67,
@@ -133,16 +130,16 @@
     },
     "score": 0.67,
     "label": "Risk-on",
-    "asOf": "Dec 29",
+    "asOf": "Dec 30",
     "gauges": [
       {
         "id": "vix",
         "name": "VIX",
         "note": "Equity volatility",
-        "value": "15.6",
-        "ref5": "15.8",
-        "ref20": "20.0",
-        "signalFast": 0,
+        "value": "16.8",
+        "ref5": "15.7",
+        "ref20": "19.9",
+        "signalFast": -1,
         "signalSlow": 1,
         "weight": 1
       },
@@ -150,8 +147,8 @@
         "id": "hy",
         "name": "High-yield spread",
         "note": "Credit stress",
-        "value": "3.51%",
-        "ref5": "3.54%",
+        "value": "3.56%",
+        "ref5": "3.53%",
         "ref20": "3.64%",
         "signalFast": 0,
         "signalSlow": 1,
@@ -161,10 +158,10 @@
         "id": "spx",
         "name": "S&P 500",
         "note": "Equities",
-        "value": "7,393",
-        "ref5": "7,388",
-        "ref20": "7,250",
-        "signalFast": 0,
+        "value": "7,331",
+        "ref5": "7,391",
+        "ref20": "7,246",
+        "signalFast": -1,
         "signalSlow": 1,
         "weight": 1
       },
@@ -172,9 +169,9 @@
         "id": "audjpy",
         "name": "AUD/JPY",
         "note": "FX risk barometer",
-        "value": "105.21",
-        "ref5": "105.49",
-        "ref20": "105.33",
+        "value": "105.39",
+        "ref5": "105.55",
+        "ref20": "105.25",
         "signalFast": 0,
         "signalSlow": 0,
         "weight": 1
@@ -246,11 +243,11 @@
     ]
   },
   "dxy": {
-    "value": 107.014,
-    "ema": 105.711,
-    "emaPrev": 105.188,
+    "value": 107.084,
+    "ema": 105.842,
+    "emaPrev": 105.296,
     "trend": 1,
-    "asOf": "Dec 30"
+    "asOf": "Dec 31"
   },
   "unmatched": [
     "FOMC Meeting Minutes"
