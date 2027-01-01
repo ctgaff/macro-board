@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:15:02.330Z",
+  "updatedAt": "2027-01-01T01:41:25.937Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -103,9 +103,9 @@
       "pending": null
     },
     "y2": {
-      "actual": 4.85,
-      "forecast": 4.8,
-      "date": "Dec 29",
+      "actual": 4.83,
+      "forecast": 4.81,
+      "date": "Dec 30",
       "src": "Treasury · vs 21-day avg"
     }
   },
@@ -182,7 +182,7 @@
         "note": "Steepening = risk-on",
         "value": "0.23%",
         "ref5": "0.17%",
-        "ref20": "0.22%",
+        "ref20": "0.21%",
         "signalFast": 1,
         "signalSlow": 0,
         "weight": 0.5
