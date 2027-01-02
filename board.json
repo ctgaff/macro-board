@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:31:38.782Z",
+  "updatedAt": "2027-01-02T01:42:43.066Z",
   "indicators": {
     "gdp": {
       "actual": 4.3,
@@ -226,7 +226,7 @@
         "ccy": "CHF",
         "net": -20361,
         "chg": 1217,
-        "pct": 86
+        "pct": 87
       },
       {
         "ccy": "CAD",
